@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Risk Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Risk Analysis Result</h1>
+
+<div class="card">
+    <p><strong>Asset:</strong> {{ asset }}</p>
+    <p><strong>Predicted Attack:</strong> {{ attack }}</p>
+    <p><strong>Exposure Level:</strong> {{ exposure }}</p>
+    <p><strong>Business Impact:</strong> {{ impact }}</p>
+
+    <h2 style="color: {{ color }};">Risk Score: {{ score }}</h2>
+    <p><strong>Risk Level:</strong> {{ level }}</p>
+
+    <p>{{ explanation }}</p>
+
+    <a href="/" class="btn">Home</a>
+</div>
+
+</body>
+</html>
